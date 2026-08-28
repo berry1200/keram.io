@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Syne', 'Space Grotesk', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', 'Space Grotesk', monospace;
+    --font-pixel: 'Pixelify Sans', 'Syne', sans-serif;
+    --font-mono-retro: 'VT323', 'JetBrains Mono', monospace;
+    --accent-electric: #CBFB45;
+    --bg-dark: #0A0A0A;
+  }
+}
+
+.font-display {
+  font-family: 'Syne', 'Space Grotesk', sans-serif;
+}
+
+.font-pixel {
+  font-family: 'Pixelify Sans', 'Syne', sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.font-mono-retro {
+  font-family: 'VT323', 'JetBrains Mono', monospace;
+}
+
+.font-body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Bold Typography & Theme Surfaces */
+.bold-box {
+  position: relative;
+  background: #111111;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7);
+}
+
+.bold-box-hover:hover {
+  border-color: rgba(203, 251, 69, 0.4);
+  box-shadow: 
+    0 0 0 1px rgba(203, 251, 69, 0.25),
+    0 12px 36px -4px rgba(0, 0, 0, 0.9),
+    0 0 30px -5px rgba(203, 251, 69, 0.15);
+}
+
+/* Pixel Art Card & Border Effects (Refined for Bold Typography Theme) */
+.pixel-box {
+  position: relative;
+  background: #111111;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 
+    0 0 0 1px rgba(255, 255, 255, 0.03),
+    inset 0 1px 0 rgba(203, 251, 69, 0.12),
+    0 20px 40px -15px rgba(0, 0, 0, 0.8);
+}
+
+.pixel-box-hover:hover {
+  border-color: rgba(203, 251, 69, 0.5);
+  box-shadow: 
+    0 0 0 1px rgba(203, 251, 69, 0.3),
+    0 0 25px -2px rgba(203, 251, 69, 0.2),
+    inset 0 1px 0 rgba(203, 251, 69, 0.3),
+    0 20px 45px -4px rgba(0, 0, 0, 0.95);
+}
+
+.pixel-corner-frame {
+  position: relative;
+}
+.pixel-corner-frame::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: 6px;
+  height: 6px;
+  border-top: 2px solid #CBFB45;
+  border-left: 2px solid #CBFB45;
+}
+.pixel-corner-frame::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 6px;
+  height: 6px;
+  border-bottom: 2px solid #CBFB45;
+  border-right: 2px solid #CBFB45;
+}
+
+/* Retro CRT scanline effect toggle */
+.scanlines {
+  background: linear-gradient(
+    rgba(10, 10, 10, 0) 50%, 
+    rgba(0, 0, 0, 0.35) 50%
+  ), linear-gradient(
+    90deg,
+    rgba(203, 251, 69, 0.02),
+    rgba(0, 0, 0, 0.02),
+    rgba(203, 251, 69, 0.02)
+  );
+  background-size: 100% 4px, 6px 100%;
+}
+
+/* Glowing electric lime pulse */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.5;
+    filter: drop-shadow(0 0 6px rgba(203, 251, 69, 0.3));
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 20px rgba(203, 251, 69, 0.7));
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3.5s ease-in-out infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}

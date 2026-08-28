@@ -1,0 +1,6 @@
+{
+  "name": "keram.io",
+  "description": "Rooted in Kerala. Built for the World. Technology studio crafting meaningful products inspired by roots and innovation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
